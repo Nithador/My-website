@@ -1,6 +1,7 @@
 import { unified } from "@astrojs/markdown-remark";
 import remarkDirective from "remark-directive";
 import remarkCvDirectives from "./src/lib/remark-cv-directives.mjs";
+import remarkCvPublications from "./src/lib/remark-cv-publications.mjs";
 
 const repoName = process.env.GITHUB_REPOSITORY?.split("/")[1] ?? "My-website";
 const isUserSite = repoName.toLowerCase() === "nithador.github.io";
@@ -11,7 +12,7 @@ export default {
   output: "static",
   markdown: {
     processor: unified({
-      remarkPlugins: [remarkDirective, remarkCvDirectives]
+      remarkPlugins: [remarkDirective, remarkCvDirectives, remarkCvPublications]
     })
   }
 };

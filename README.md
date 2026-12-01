@@ -29,6 +29,8 @@ The production site is generated in `dist/`.
 
 The editable CV source lives in `src/content/cv.md`. The website CV page and the print-specific route at `/cv/print/` both render from this Markdown file.
 
+Add publications under **Research Publications** in the same file. The Publications page reads those two numbered lists in order. Follow the existing citation format with authors, a quoted title, an italicized venue, the year, and a DOI link. The `featuredPublicationDois` field selects the papers shown on the homepage.
+
 Use `cv-entry` blocks for dated entries that should render as a two-column CV row:
 
 ```md
